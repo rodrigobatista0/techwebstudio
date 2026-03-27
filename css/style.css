@@ -122,15 +122,30 @@ body {
 
 /* --- HERO SECTION --- */
 .hero-section {
-    height: 100vh;
     display: flex;
     align-items: center;
-    padding: 0 10%;
-    background: radial-gradient(circle at top right, #001a4d, transparent);
+    justify-content: space-between;
+    padding: 60px 10%;
+    background-color: #000b21; /* Cor escura do seu print */
+    min-height: 80vh;
+}
+
+.hero-visual {
+    flex: 1;
+    display: flex;
+    justify-content: center; /* Centraliza o logo dentro do espaço da direita */
+    align-items: center;
 }
 
 .hero-content {
     max-width: 800px;
+}
+
+.hero-logo {
+    max-width: 700px; 
+    width: 100%;
+    height: auto;
+    filter: drop-shadow(0px 0px 20px rgba(0, 123, 255, 0.2)); 
 }
 
 .badge {
@@ -361,6 +376,13 @@ h2 span { color: var(--primary); }
     font-size: 0.9rem;
     text-transform: uppercase;
     letter-spacing: 1px;
+} 
+
+.footer-bottom {
+    text-align: center;
+    padding: 20px 0;
+    color: var(--primary);
+    font-size: 0.9rem;
 }
 
 /* Responsividade para o Contacto */

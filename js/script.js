@@ -25,18 +25,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         });
     });
 });
-// Senha para a Área de Funcionários
-function checkPass() {
-    const password = prompt("Introduza a senha de acesso:");
-    
-    // Podes mudar a senha aqui (atualmente é 'batista123')
-    if (password === "batista123") {
-        document.getElementById("staff-panel").style.display = "block";
-        alert("Acesso Autorizado. Bom trabalho!");
-    } else {
-        alert("Senha incorreta. Acesso negado.");
-    }
-}
+
 
 // Fechar Loader (Garante que o site aparece)
 window.addEventListener('load', () => {
